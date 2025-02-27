@@ -1,0 +1,29 @@
+{
+  "configurations" : [
+    {
+      "id" : "B680A7B5-7E85-4BB6-BB61-BF5E3A326774",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:UltimateService.xcodeproj",
+      "identifier" : "A103814F2D70B2F600222D88",
+      "name" : "UltimateService"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:UltimateService.xcodeproj",
+        "identifier" : "A150B5EE2E5FF04500070671",
+        "name" : "UltimateServiceTests"
+      }
+    }
+  ],
+  "version" : 1
+}
